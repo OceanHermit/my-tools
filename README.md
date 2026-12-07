@@ -58,6 +58,7 @@ my-tools/
 ├── chirashi-map/
 │   ├── index.html
 │   └── firestore.rules
+├── kyogaku-ichimon-gas/  # 教学一日一問投稿（Apps Script のコードの控え。Web ページではない）
 ├── SECURITY.md           # ★作る・公開するときのセキュリティの決まり★
 ├── CLAUDE.md             # Claude Code への指示（SECURITY.md を守らせる）
 ├── scripts/security-check.sh  # 公開前の自動チェック

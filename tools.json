@@ -1,6 +1,32 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-07",
   "tools": [
+    {
+      "id": "t13",
+      "name": "教学 一日一問投稿（Discord）",
+      "summary": "スプレッドシートの問題集から毎朝ランダムに1問を Discord に投稿し、夕方に答えをスポイラーで出す Apps Script。同じスプレッドシートの「プラン」から、全員の今日の目標と試験までのカウントダウンも毎朝送る。",
+      "status": "live",
+      "progress": 90,
+      "next": [
+        "Webhook URL をスクリプト プロパティに移し、コードから消す",
+        "改修版のコードを Apps Script に貼り替え、数日エラー通知が来ないか見る"
+      ],
+      "links": [
+        {
+          "label": "コードの控え（このリポジトリ）",
+          "url": "https://github.com/OceanHermit/my-tools/tree/main/kyogaku-ichimon-gas"
+        },
+        {
+          "label": "教学DB(毎日投稿)（スプレッドシート）",
+          "url": ""
+        },
+        {
+          "label": "Apps Script: 教学一日一問投稿",
+          "url": ""
+        }
+      ],
+      "updated": "2026-12-07"
+    },
     {
       "id": "t12",
       "name": "NEKO-ZUKAI",
